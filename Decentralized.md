@@ -5,7 +5,7 @@ This document contains information on how the decentralized Qbix Platform will w
 ### Definitions
 
 * An **app** is website with a back-end server, including a database. It may be entirely built on the [Qbix Platform ](https://qbix.com/platform) or just use [Platform.js](https://qbix.com/plugins/Platform/js/Platform.js) for authentication.
-* A **domain** is [as normally defined](https://en.wikipedia.org/wiki/Domain_name). It typically hosts one databases for users, streams, etc.
+* A **domain** is [as normally defined](https://en.wikipedia.org/wiki/Domain_name). It typically hosts one or more databases for users, streams, etc.
 * The Qbix **installer** is used to install and update various versions of apps and plugins, which connect to these databases.
 * A **community** is a user in an app's database which represents a community or organization.
 * The **roles** in a community are its contact labels such as `"$AppName/admins"` for admins.
