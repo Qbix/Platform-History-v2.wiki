@@ -26,7 +26,7 @@ U) Users will be able to
 C) Communities will be able to
 
 1. Release their own apps on the app stores, if they want, or use a web app.
-2. Create widgets that other apps can add, which will use technique U5 to show a personalized and social experience seamlessly without even a single click/tap to log in.
+2. Create widgets that other apps can add, which will use feature U5 to show a personalized and social experience seamlessly without even a single click/tap to log in.
 3. Import spreadsheets and invite batches of people (e.g. class of 2017). Get notifications and reports as they accept invitations and sign up.
 4. Host aggregators (of events, photos, or an entire search engine or social posting board) and subscribe to changes in the linked resources.
 5. Host multiple sub-communities in their database, and release apps for other communities to install. For example a "Phi Beta Kappa" or "Chess" app that works across universities.
