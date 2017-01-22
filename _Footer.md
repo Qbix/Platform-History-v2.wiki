@@ -1,0 +1,1 @@
+Copy right [Qbix Platform](https://qbix.com/platform)
