@@ -15,7 +15,7 @@ This document contains information on how the decentralized Qbix Platform will w
 
 ### Features
 
-U) Users will be able to 
+## U: Users will be able to 
 
 1. Sign into any app *A* in one click/tap by authenticating with another app *B*. The user ids on *A* and *B* will be completely different, preventing easy tracking of the user between domains.
 2. Share their user id on *B* with whoever they want. They may share with certain contacts in some address book, such as all contacts on *A* under the label "Users/friends". They may also share with contacts who chose to host on some other home app *C* or *D*. This notifies the friends that you've signed up.
@@ -23,7 +23,7 @@ U) Users will be able to
 4. Send private messages to each other across domains and home apps, and encrypt some data to be decrypted only by a user's clients and devices, and handled by scripts which run a sandboxed Javascript environment.
 5. Have their user name and local streams displayed in iframes hosted by *B* until such time as they want to import these streams into *B* using an oAuth flow. *B* can also subscribe to notifications for when these streams change, and pull the changes.
 
-C) Communities will be able to
+## C: Communities will be able to
 
 1. Release their own apps on the app stores, if they want, or use a web app.
 2. Create widgets that other apps can add, which will use feature U5 to show a personalized and social experience seamlessly without even a single click/tap to log in.
