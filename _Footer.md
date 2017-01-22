@@ -1,1 +1,1 @@
-[Qbix Platform](https://qbix.com/platform) is a trademark of [Qbix Inc.](https://qbix.com)
+[Qbix Platform](https://qbix.com/platform) is maintained by of [Qbix Inc.](https://qbix.com)
