@@ -1,1 +1,1 @@
-Copy right [Qbix Platform](https://qbix.com/platform)
+[Qbix Platform](https://qbix.com/platform) is a trademark of [Qbix](https://qbix.com)
